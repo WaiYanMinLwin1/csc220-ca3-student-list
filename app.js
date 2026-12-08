@@ -1,4 +1,4 @@
-const students = ["Nan Chai", "Aung Myat", "Priya Rao"];
+const students = ["Nan Chai", "Aung Myat", "Priya Rao", "Mya Lin"];
  
 const list = document.querySelector("#list");
  
